@@ -1,4 +1,4 @@
-## Admin Guide
+## [Admin Guide](AdminGuide)
 Topics include
 * System Requirements
 * Installation
