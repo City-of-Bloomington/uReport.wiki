@@ -1,3 +1,4 @@
+# [[Admin Guide|Install]]
 * [[System Requirements|Requirements]]
 * [[Installation|Install]]
 * [[Updating|Update]]
