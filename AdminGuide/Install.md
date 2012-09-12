@@ -97,7 +97,8 @@ the configuration.inc in place, you should be able see the application in your
 browser. Point your browser to whatever URL you chose in your Apache
 configuration and make sure the page loads with no errors. Your should see
 something like this:
-[[/AdminGuide/freshInstall.png]]
+![[freshInstall.png]]
+
 
 ## Create an Administrator account
 
