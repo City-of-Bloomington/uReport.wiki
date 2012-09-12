@@ -1,13 +1,13 @@
-## [Admin Guide](AdminGuide)
+## [[Admin Guide]]
 Topics include
 * System Requirements
 * Installation
 
-## User Guide
+## [[User Guide]]
 Topics include
 * Getting started
 * Understanding the system
 * Workflow
 
-## Developer Guide
+## [[Developer Guide]]
 For anyone who wishes to contribute
