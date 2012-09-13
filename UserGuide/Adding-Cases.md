@@ -2,7 +2,7 @@
 
 There are three ways to add a new case using uReport:
 
-## The form on the Cases page.
+## New Case link
 
 This is the most straight forward. Simply click the "New Case" link.
 
