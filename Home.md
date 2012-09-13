@@ -2,6 +2,7 @@
 Topics include
 * System Requirements
 * Installation
+* Backup / Restore
 
 ## [[User Guide]]
 Topics include
