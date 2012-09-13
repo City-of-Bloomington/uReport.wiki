@@ -2,7 +2,7 @@
 
 There are three ways to add a new case using uReport:
 
-## The form on the Cases page.
+## New Case link
 
 This is the most straight forward. Simply click the "New Case" link.
 
@@ -15,7 +15,7 @@ On each location's home page there is an add new case button that takes you to
 the form. You can also choose to add a new issue to an existing case instead.
 
 Note: cases must be open to add a new issue to them.
-[[/UserGuide/images/case_issues.png]]
+[[/UserGuide/images/newissue.jpg]]
 
 ## Search for a person.
 

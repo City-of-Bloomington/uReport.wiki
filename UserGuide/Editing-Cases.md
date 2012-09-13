@@ -12,6 +12,7 @@ next to the case's status. Click on the icon to re-open the case.
 All of the editable data for a case is found in the upper lefthand corner of the
 case's homepage. Each option can be edited by clicking on the pencil icon:
 [[/UserGuide/images/edit.png]]
+
 [[/UserGuide/images/metadata.jpg]]
 
 ## Add actions
