@@ -1,14 +1,20 @@
 # Developer Guide
-## Overview
-* [[Architecture]]
+## [[Architecture]]
 * [[Models]]
 * [[Controllers]]
 * [[Front Controller]]
 * [[Templates]]
 * [[Blocks]]
 
-## Principles and Concepts
+## Features
+* [[Authentication]]
+* [[Access Control]]
+* Template Helpers
 * [[Context Switching]]
-* Progressive Enhancement
-* Accessibility (Section 508)
 * [[Pagination]]
+
+## Principles
+* Coding Style
+* Accessibility (Section 508)
+* Progressive Enhancement
+* Unobtrusive Javascript
