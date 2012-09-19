@@ -9,7 +9,7 @@
 ## Features
 * [[Authentication]]
 * [[Access Control]]
-* Template Helpers
+* [[Template Helpers|Helpers]]
 * [[Context Switching]]
 * [[Pagination]]
 
