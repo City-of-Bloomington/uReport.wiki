@@ -20,6 +20,20 @@ Blocks of content that have been populated by the Controller.  Templates store
 all their Blocks in a multi-demensional array.  The *main* or default set of
 content Blocks are stored in the top of the array.
 
+## The Default Template
+If no name is used when creating the Template, then the system will load the
+default Template.  This is a special filename that must exist, named
+`default.inc`.  This filename must exist in each of the output formats exist.
+
+## Output Formats
+Because we are combining the idea of a web application and a web service,
+Templates support multiple output formats.  The default output format served
+is html; however, you can also provide other formats of the same Template as
+needed. (See [[Context Switching]])
+
+Both Templates and Blocks are organized by output format.  Under each output
+format directory, the filenames should match.
+
 ## Panels
 Panels are a solution to a Layout problem with Templates.  When you have a
 Template that is representing a whole page or screen, you often have multiple

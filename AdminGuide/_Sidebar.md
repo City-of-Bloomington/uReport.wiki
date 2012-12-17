@@ -7,5 +7,11 @@
 * [[LDAP]]
 * [[Solr]]
 
-# Linux setup
+# [[Linux-Setup]]
 * [[Ubuntu Installation]]
+* [[MySQL]]
+* [[Java]]
+* [[Tomcat]]
+* [[Apache]]
+* [[Tomcat Connectors]]
+* [[PHP]]

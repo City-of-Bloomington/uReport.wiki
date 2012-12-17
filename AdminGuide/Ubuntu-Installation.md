@@ -72,7 +72,6 @@ server ntp.ubuntu.com
 ```
 
 ### Timezone
-Timezone
 On a fresh install, sometimes, the timezone is usually not set correctly. You'll need to change this before NTP will pull in a correct date. We're using America/Indiana/Indianapolis.
 
 `sudo dpkg-reconfigure tzdata`
@@ -86,13 +85,21 @@ sudo service ntp start
 
 ## Users
 The default Ubuntu settings for adding users are not so nice. In particular, we want to set make it so user accounts are created using the bash shell, by default.
-`useradd -D -s /bin/bash`
+`sudo useradd -D -s /bin/bash`
 
 Users can now be added using:
-`useradd -m username`
+`sudo useradd -m username`
 
 I typically add our sysadmin users to staff and sudo groups:
 ```bash
-gpasswd -a username sudo
-gpasswd -a username sudo
+sudo gpasswd -a username sudo
+sudo gpasswd -a username sudo
 ```
+
+## Good to go
+At this point, you have a relatively small linux server all set up and ready to start putting whatever server applications you want to use.
+
+If you're doing this on a virtual machine...at this point, I typically quit out of the VMWare console and ssh in to my new virtual machine.  Doing all this over ssh is much faster than dealing the VMWare's console.
+
+If you're doing this on a physcial machine, this is where I typically log out and rack the machine.  Or just unplug the monitor - at this point it can run headless, and ssh is more convenient than standing in front of some server in the benchroom.
+
