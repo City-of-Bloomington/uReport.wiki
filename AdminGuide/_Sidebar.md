@@ -6,3 +6,6 @@
 * [[CAS]]
 * [[LDAP]]
 * [[Solr]]
+
+# Linux setup
+* [[Ubuntu Installation]]
