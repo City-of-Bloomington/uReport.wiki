@@ -35,8 +35,8 @@ sudo ./configure --prefix=/usr/local/apache \
 --disable-userdir \
 --disable-autoindex
 
-make
-make install
+sudo make
+sudo make install
 ```
 
 ## Apache User
