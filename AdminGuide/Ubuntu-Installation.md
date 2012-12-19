@@ -92,7 +92,7 @@ Users can now be added using:
 
 I typically add our sysadmin users to staff and sudo groups:
 ```bash
-sudo gpasswd -a username sudo
+sudo gpasswd -a username staff
 sudo gpasswd -a username sudo
 ```
 
