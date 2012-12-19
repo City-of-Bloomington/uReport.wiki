@@ -45,7 +45,7 @@ PHP will automatically add in a line to httpd.conf to load the php module. To th
 `sudo nano /usr/local/apache/conf/httpd.conf`
 ```apache
 LoadModule php5_module        modules/libphp5.so    # Added automatically by PHP
-AddType application/x-httpd-php .php5
+AddType application/x-httpd-php .php
 ```
 
 ## PHP Configuration
