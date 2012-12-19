@@ -60,7 +60,7 @@ attach to reports. You should adjust these values for your expected use case.
 NameVirtualHost *:80
 <VirtualHost *:80>
 	Redirect /crm https://localhost/crm
-</VirtualHost*gt;
+</VirtualHost*>
 #------------------------------------------------------------------------
 # Citizen reporting and work tracking system
 #------------------------------------------------------------------------
