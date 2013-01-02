@@ -45,7 +45,7 @@ PHP will automatically add in a line to httpd.conf to load the php module. To th
 `sudo nano /usr/local/apache/conf/httpd.conf`
 ```apache
 LoadModule php5_module        modules/libphp5.so    # Added automatically by PHP
-AddType application/x-httpd-php .php5
+AddType application/x-httpd-php .php
 ```
 
 ## PHP Configuration
@@ -58,6 +58,20 @@ PHP now ships with two example configurations. The production configuration cont
 We use the development/production configurations as appropriate for each server. There are only a few settings we need to configure in either of them. The settings we change are the same in either configuration.
 
 ```
+; This directive determines whether or not PHP will recognize code between
+; <? and ?> tags as PHP source which should be processed as such. It's been
+; recommended for several years that you not use the short tag "short cut" and
+; instead to use the full <?php and ?> tag combination. With the wide spread use
+; of XML and use of these tags by other languages, the server can become easily
+; confused and end up parsing the wrong code in the wrong context. But because
+; this short cut has been a feature for such a long time, it's currently still
+; supported for backwards compatibility, but we recommend you don't use them.
+; Default Value: On
+; Development Value: Off
+; Production Value: Off
+; http://php.net/short-open-tag
+short_open_tag = Off
+
 ; The separator used in PHP generated URLs to separate arguments.
 ; PHP's default setting is "&".
 ; http://php.net/arg-separator.output
