@@ -83,6 +83,28 @@ Alias /crm "/var/www/sites/crm/public"
 </Directory>
 ```
 
+## MySQL setup
+
+You will need to create a database for CRM.  It's safest to create a user just
+for this database.  In MySQL, here's how to create a database, called "crm".
+We can also create a user with a username of "crm" and create a password for
+that user.
+
+```mysql
+create database crm;
+grant all privileges on crm.* to crm@localhost identified by 'somepassword';
+flush privileges;
+```
+
+The database is now created, but it is still empty.  We need to create all the
+tables needed inside the database, and load those tables with some initial data.
+In `/scripts` is a `mysql.sql` that will do just that.  We can use the mysql
+command line to load this script.
+```bash
+cd /scripts
+mysql -p crm < mysql.sql
+```
+
 ## CRM configuration
 
 CRM comes with an empty configuration file called `configuration.inc.default`.
