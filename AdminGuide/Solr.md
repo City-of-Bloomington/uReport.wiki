@@ -9,16 +9,20 @@ us save whatever fields are required for each record and still search across all
 of the fields. Solr documents do not need to have the same set of fields from
 one document to the next.
 
+## Download
+Download the latest binary version of Solr from [[http://www.apache.org/dyn/closer.cgi/lucene/solr]].
+I usually grab the tarball version.
+
 ## Installing Solr
 
-Solr installation instructions are on the
+Official Solr installation instructions are on the
 [[Solr Wiki|http://wiki.apache.org/solr]].
 
 If you are already using Solr for other web applications, or if you are planning
 on using it for multiple applications, you might look into setting up
 [[Multiple Cores|http://wiki.apache.org/solr/CoreAdmin]] in Solr.
 
-CRM ships with a Solr schema ready to drop into your Solr conf directory:
+CRM ships with a Solr schema ready to drop into your Solr core's conf directory:
 `crm/scripts/solr/schema.xml`.
 
 ## Configuration
