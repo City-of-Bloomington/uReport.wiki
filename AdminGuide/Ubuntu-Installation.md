@@ -36,6 +36,7 @@ git \
 aptitude \
 rsync \
 dnsutils \
+libmysqlclient-dev \
 libxml2-dev \
 libxslt-dev \
 libldap2-dev \
