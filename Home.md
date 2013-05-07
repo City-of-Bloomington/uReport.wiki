@@ -13,7 +13,7 @@ Topics include
 ## [[Developer Guide]]
 For anyone who wishes to contribute
 
-##[[Use case Functionality By Web Page]]
+##[[Use Case Functionality By Web Page]]
 The rationale behind different features broken down by page
 
 ##[[Use Cases]]
