@@ -8,4 +8,4 @@ There's been a request to associate a category with a specific person instead of
 ##Locations
 Currently we only accept text-based locations on the add new case form. We'd like to add the ability to add locations via a map as well. We currently have a problem trying to search for locations without a specific address to point to. 
 
-We need to be able to search for locations based on both a text string and a 
+We need to be able to search for locations based on both a text string, as well as a radius on a map. Being able to maintain both is complicated and a plan for this hasn't been finalized.
