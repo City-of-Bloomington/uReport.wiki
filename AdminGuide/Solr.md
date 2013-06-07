@@ -10,8 +10,9 @@ of the fields. Solr documents do not need to have the same set of fields from
 one document to the next.
 
 ## Download
-Download the latest binary version of Solr from [[http://www.apache.org/dyn/closer.cgi/lucene/solr]].
-I usually grab the tarball version.
+Download the 4.2 binary version of Solr from [[http://www.apache.org/dyn/closer.cgi/lucene/solr]].  I usually grab the tarball version.
+
+I have tried using the 4.3 version, but have yet to get Solr 4.3 to run.  It seems they are rewriting a huge chunk of the configuration system for it.  If someone has knows how to get 4.3 up and running, send me an email.
 
 ## Installing Solr
 
