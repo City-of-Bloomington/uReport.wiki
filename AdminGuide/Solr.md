@@ -1,7 +1,7 @@
 # Solr
 
 CRM allows for custom fields to be defined at both the Ticket level and the
-Issue level. Storing additional fields on an ad-hoc basis is a relational
+Issue level. Storing additional fields on an ad-hoc basis in a relational
 database makes searching for records based on those fields very challenging.
 
 To solve this, CRM indexes all Ticket records in Solr for searching. Solr lets
@@ -12,7 +12,7 @@ one document to the next.
 ## Download
 Download the 4.2 binary version of Solr from [[http://www.apache.org/dyn/closer.cgi/lucene/solr]].  I usually grab the tarball version.
 
-I have tried using the 4.3 version, but have yet to get Solr 4.3 to run.  It seems they are rewriting a huge chunk of the configuration system for it.  If someone has knows how to get 4.3 up and running, send me an email.
+I have tried using the 4.3 version, but have yet to get Solr 4.3 to run.  It seems they are rewriting a huge chunk of the configuration system for it.  If someone knows how to get 4.3 up and running, send me an email.
 
 ## Installing Solr
 
