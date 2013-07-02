@@ -14,7 +14,7 @@ sudo mv apache-tomcat-x.x.xx /usr/local/tomcat
 For the most part, Tomcat is ready to run. We're just going to point it to our custom web directory, instead of the webApps directory that ships with Tomcat.  Look for the Host declaration tag.  It's down towards the bottom of the file.
 `sudo nano /usr/local/tomcat/conf/server.xml`
 ```xml
-	<Host name="localhost" appBase="/srv/www/webapps"
+	<Host name="localhost" appBase="/srv/webapps"
 	unpackWARs="true" autoDeploy="true"
 	xmlValidation="true" xmlNamespaceAware="true">
 ```
@@ -22,7 +22,7 @@ For the most part, Tomcat is ready to run. We're just going to point it to our c
 ## Create the webApps directory
 If you haven't set up the /srv partition, you'll need to create the directory we just referenced.
 ```bash
-sudo mkdir -p /srv/www/webapps
+sudo mkdir -p /srv/webapps
 ```
 
 ## Starting Tomcat
