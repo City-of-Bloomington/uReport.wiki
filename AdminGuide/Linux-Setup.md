@@ -1,5 +1,5 @@
 # Linux Setup
-If you are new to Linux, it might be useful to see examples of how to set all this stuff up.  This is not the only way to set things up.  Each distribution and any person you ask is going to have varying ways they prefer to set up this applications.  This is just how I typically do it.
+If you are new to Linux, it might be useful to see examples of how to set all this stuff up.  This is not the only way to set things up.  Each distribution and any person you ask is going to have varying ways they prefer to set up a linux web server.  This is just how I typically do it.
 
 Here are the latest configuration options that I use for LAMP stuff. See the individual pages for detailed information.  If, like me, you are compiling PHP, you you need to have MySQL installed first.
 
