@@ -6,7 +6,7 @@ There are lots of linux distributions out there, and any one will work.  Choose 
 ## Partitioning
 Here's my typical partitioning scheme for web application servers. The goal is to have web applications on their own partition, and to maximize the amount of space for web applications. We still want to have a reasonable amount of space for user home directories, but we don't need to create a seperate partition for that.
 
-Linux filesystem standards recommend using `/srv` for data served by this server. This seems the best place for web applications. We used to put them in `/var/www` but there was always the danger of wiping that partition if rebuilding the machine with that directory already mounted. So now, we'll be using `/srv/www` instead of `/var/www`.
+Linux filesystem standards recommend using `/srv` for data served by this server. This seems the best place for web applications. We used to put them in `/var/www` but there was always the danger of wiping that partition if rebuilding the machine with that directory already mounted. So now, we'll be using `/srv` instead of `/var/www`.
 
 * swap 2G
 * `/` 18G
