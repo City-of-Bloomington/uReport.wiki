@@ -1,11 +1,13 @@
-# PHP (5.4)
+# PHP
+These instructions are the same for PHP version 5.3-5.5
+
 ## Download
 Grab the latest source code tarball from:
 http://www.php.net/downloads.php
 
 ```bash
-tar xzvf php-5.4.X.tar.gz
-cd php-5.4.X
+tar xzvf php-5.5.X.tar.gz
+cd php-5.5.X
 ```
 
 ## Compile and Install
