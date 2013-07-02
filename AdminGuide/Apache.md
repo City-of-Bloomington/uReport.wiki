@@ -73,8 +73,8 @@ Group apache
 # documents. By default, all requests are taken from this directory, but
 # symbolic links and aliases may be used to point to other locations.
 #
-DocumentRoot "/srv/www/sites/master"
-<Directory "/srv/www/sites/master">
+DocumentRoot "/srv/sites/master"
+<Directory "/srv/sites/master">
 
 
 #
@@ -122,10 +122,10 @@ Include conf/websites.conf
 ## Create the files and directories we referred to in the configuration
 We go ahead and give ownership of the web directories to Apache, and set our users up as the group.  That way, the handful of us web developers can all edit the stuff in websites.  (To each his own, this is just how we do it)
 ```bash
-sudo mkdir -p /srv/www/sites
-sudo cp -R /usr/local/apache/htdocs /srv/www/sites/master
-sudo chown -R apache:staff /srv/www
-sudo chmod -R g+w /srv/www/sites
+sudo mkdir -p /srv/sites
+sudo cp -R /usr/local/apache/htdocs /srv/sites/master
+sudo chown -R apache:staff /srv/sites
+sudo chmod -R g+w /srv/sites
 
 sudo touch /usr/local/apache/conf/websites.conf
 ```
