@@ -10,7 +10,7 @@ tar xzvf php-5.5.X.tar.gz
 cd php-5.5.X
 ```
 
-## Compile and Install
+## Configure, Make, and Install
 ```bash
 sudo ./configure --prefix=/usr/local/php \
 --with-apxs2=/usr/local/apache/bin/apxs \
@@ -40,6 +40,12 @@ Ubuntu has moved the libraries around. For PHP to be able to find shared librari
 --with-libdir=/lib/x86_64-linux-gnu
 or
 --with-libdir=/lib/i386-linux-gnu
+```
+
+### Compile
+```bash
+sudo make
+sudo make install
 ```
 
 ## Apache Configuration

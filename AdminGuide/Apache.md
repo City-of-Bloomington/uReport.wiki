@@ -16,7 +16,7 @@ sudo tar xzvf httpd-2.4.x.tar.gz
 sudo tar xzvf apr-1.4.x.tar.gz
 sudo tar xzvf apr-util-1.5.x.tar.gz
 sudo mv apr-1.4.x httpd-2.4.x/srclib/apr
-sudo mv apr-1.5.x httpd-2.4.x/srclib/apr-util
+sudo mv apr-util-1.5.x httpd-2.4.x/srclib/apr-util
 ```
 
 ## Compile
@@ -143,7 +143,7 @@ sudo sysv-rc-conf
 
 Apache should start up okay now.  If there's any errors, check the error log in `/var/log/httpd`.
 ```bash
-service apache start
+sudo service apache start
 ```
 ## Log Rotation
 We want to use the system's logrotate script to manage our logs. It needs to know where we keep our apache logs, and what to do with them. Create or edit the `/etc/logrotate.d/apache` file
