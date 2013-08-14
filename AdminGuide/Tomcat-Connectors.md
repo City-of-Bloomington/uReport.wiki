@@ -11,8 +11,9 @@ sudo tar xzvf tomcat-connectors-1.2.XX-src.tar.gz
 ```
 
 ## Compile
+The source code is actually in the {{native}} subdirectory.  You'll need to go into that directory to do the configure, make, and make install.
 ```bash
-cd tomcat-connectors-1.2.XX-src
+cd tomcat-connectors-1.2.XX-src/native
 
 sudo  ./configure --with-apxs=/usr/local/apache/bin/apxs \
 --with-java-home=/usr/local/java
