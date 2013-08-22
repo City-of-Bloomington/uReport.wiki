@@ -5,4 +5,4 @@
 * [[Editing Cases]]
 * [[Workflow]]
 
-[_TOC_]
+[[_TOC_]]
