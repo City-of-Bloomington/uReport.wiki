@@ -4,5 +4,3 @@
 * [[Finding Cases]]
 * [[Editing Cases]]
 * [[Workflow]]
-
-[[_TOC_]]
