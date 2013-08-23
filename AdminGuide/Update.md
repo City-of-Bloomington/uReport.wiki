@@ -25,6 +25,12 @@ downside to this technique is that during development, scripts become obsolete
 and are deleted from the application. These obsolete files will not be removed
 if you copy over your existing installation.
 
+## Check for new configuration options
+There are a few new configuration settings that must be added to your previous
+configuration.inc. You can copy the default settings from configuration.inc.default
+into your previous configuration.inc. Inside configuration.inc.default, look for,
+and copy these settings into your previous configuration.inc.
+
 ## Run any upgrade scripts
 
 Some version involve changes to the data or directory structure of the
@@ -47,4 +53,18 @@ More complex updates are written in PHP. These need to be run on the server
 using the PHP command line.
 ```bash
 php migrations/x.x-x.x/update_stuff.php
+```
+
+## Update your Solr schema.xml
+If the new version has made changes to the Solr schema, we will include a
+copy of the new schema.xml inside the `scripts/migration/` directory.  If
+you don't see a new schema.xml there, then no changes have been made, and
+there's no need to reindex.
+
+If there is a schema.xml inside of `scripts/migration/` you'll need to replace
+your current Solr core's schema.xml with the new version and re-index the Solr
+search engine.
+```bash
+cd /crm/scripts/solr
+php indexSearch.php
 ```
