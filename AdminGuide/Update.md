@@ -25,6 +25,8 @@ downside to this technique is that during development, scripts become obsolete
 and are deleted from the application. These obsolete files will not be removed
 if you copy over your existing installation.
 
+Double check to make sure Apache still has permission to write files into the data directory.
+
 ## Check for new configuration options
 There are a few new configuration settings that must be added to your previous
 configuration.inc. You can copy the default settings from configuration.inc.default
