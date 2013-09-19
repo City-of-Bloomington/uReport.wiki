@@ -35,8 +35,8 @@ The distance based clustering [12] on server side can solve the problems in grid
 begin
     for t ∈ tickets do
         select the tickets tics within r distance to t;
-        get all the clusters containing ticket in tics;
-        calculate the centroid of the clusters;
+        get all the clusters clus containing at least one ticket in tics
+        and calculate the centroids of the clus;
         if the centroid of the closest cluster c is within r distance to t
             assign c’s cluster id to t;
         else
@@ -46,9 +46,9 @@ begin
 end
 </code></pre>
 
-To cluster in this way, The displaying effect becomes very good, no matter how many tickets are there, the server can calculate the centroid of clusters and the number of tickets in the clusters instantaneously. But the time to assign cluster id for each tickets for each cluster level is very long. It takes up to 18 hours to finish assigning cluster id. However it is acceptable, because this calculation will only happen once.  Later when the user add more tickets into existed database, it just need to calculate for that one ticket, which is very fast.
-But to make it perfectly, we still spend some time to improve this cluster id assigning process. In the previous calculation, the centroid data is not stored. When assigning cluster id for each ticket, we need to do calculation to get the centroids of clusters around the ticket. We improved this by creating a new table “clusters”. The centroids will be stored. When a new ticket comes in, it only needs to get the closest cluster centroid. If it will join the cluster, it only needs to update the centroid for that cluster. This improvement boosted the cluster id assigning process from 18 hours to 45 mins.
-In addition, for the clusters with less than 5 tickets, it’s better to show the individual tickets rather than clusters. To display both clusters and tickets on the same map. We will query to Solr twice. The first query gets all the clusters within current bounding box but only displays the clusters with more than 5 tickets. For the small clusters, we record their cluster ids, and query to Solr again using “OR” operation. For example:
+To cluster in this way, The displaying effect becomes much better, no matter how many tickets are there, the server can calculate the centroid of clusters and the number of tickets in the clusters instantaneously. But the time to assign cluster id for each tickets for each cluster level is very long. It takes up to 18 hours to finish assigning cluster id. However it is acceptable, because this calculation will only happen once.  Later when the user add more tickets into existed database, it just need to calculate for that one ticket, which is very fast.
+But to make it perfect, we still spent some time to improve this cluster id assigning process. In the previous calculation, the centroid data is not stored. When assigning cluster id for each ticket, we need to do calculation to get the centroids of clusters around the ticket. We improved this by creating a new table “clusters”. The centroids will be stored. When a new ticket comes in, it only needs to get the closest cluster centroid. If the cluster is close enough for the ticket to join, it only needs to assign the cluster's id to the new ticket and update the centroid for that cluster. This improvement boosted the cluster id assigning process from 18 hours to 45 mins.
+In addition, for the clusters with less than 5 tickets, it’d better show the individual tickets rather than clusters. To display both clusters and tickets on the same map. We will query to Solr twice. The first query gets all the clusters within current bounding box but only displays the clusters with more than 5 tickets. For the small clusters, we record their cluster ids, and query to Solr again using “OR” operation. For example:
 <pre><code>
 localhost/solr/quan/select?q=*:*&fq=cluster_id_lv0(2518 OR 2618 OR 12509)&fq=coordinates: :[39.169000,-86.550000 TO 39.170000,-86.549000]&rows=100
 </code></pre>
