@@ -1,4 +1,3 @@
-
 * Open Source Application: uReport (https://github.com/City-of-Bloomington/uReport)
 * Author: Quan Zhang (quanzhang@acm.org)
 * Mentor: Cliff Inghamn (inghamn@bloomington.in.gov)
@@ -27,7 +26,7 @@ we need is the number of tickets of clusters and the centroids of clusters rathe
 localhost/solr/quan/select?q=*:*&stats=true&stats.field=latitude&stats.field=longitude&stats.facet=geohash_lv8&fq=coordinates:[39.169000,-86.550000 TO 39.170000,-86.549000]&rows=0
 </code></pre>
 
-In this way, we can display the clusters with count on the centroid very fastly. However, the view is bad, the clusters are always like standing in a queue when the real tickets distribution is even. Also, in some part of map, two clusters are too close to each other, but since they belong to different grids, they will be shown in different clusters no matter how close they really are.
+In this way, we can display the clusters with count on the centroid very fast. However, the view is bad, the clusters are always like standing in a queue when the real tickets distribution is even. Also, in some part of map, two clusters are too close to each other, but since they belong to different grids, they will be shown in different clusters no matter how close they really are.
 
 
 ### Distance based clustering on server side:
@@ -84,7 +83,6 @@ https://github.com/asonge/php-geohash/blob/master/geohash.php
 
 [8] Base 32 GeoHash:
 http://en.wikipedia.org/wiki/Geohash#Decode_from_base_32
-
 
 [9] Geocluster: Server-side clustering for mapping in Drupal based on Geohash:
 https://groups.drupal.org/node/296238
