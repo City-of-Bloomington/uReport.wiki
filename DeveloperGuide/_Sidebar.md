@@ -12,6 +12,7 @@
 * [[Template Helpers|Helpers]]
 * [[Context Switching]]
 * [[Pagination]]
+* [[Mapping]]
 
 ## Principles
 * Coding Style
