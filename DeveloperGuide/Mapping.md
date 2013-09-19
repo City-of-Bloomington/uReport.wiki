@@ -57,7 +57,7 @@ Finally, I displayed the clusters in colorful pictures[13]. To do so, I overwrot
 ## Conclusion:
 The main idea of this server side clustering is to calculate as much as possible when storing the tickets in Solr. When doing the clustering on Solr server, it only needs to use the Solr Stats Component to group tickets by cluster id and calculate the centroid. This designing idea can apply to many GIS applications with huge point data. 
 
-References:
+## References:
 
 [1] Solr 4.0 Spatial Search:
 http://wiki.apache.org/solr/SolrAdaptersForLuceneSpatial4
