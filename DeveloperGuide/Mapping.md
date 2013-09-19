@@ -1,4 +1,3 @@
-# Marker Clustering on Server Side
 
 * Open Source Application: uReport (https://github.com/City-of-Bloomington/uReport)
 * Author: Quan Zhang (quanzhang@acm.org)
