@@ -55,3 +55,52 @@ In addition, for the clusters with less than 5 tickets, it’s better to show th
 localhost/solr/quan/select?q=*:*&fq=cluster_id_lv0(2518 OR 2618 OR 12509)&fq=coordinates: :[39.169000,-86.550000 TO 39.170000,-86.549000]&rows=100
 </code></pre>
 Finally, I displayed the clusters in colorful pictures[13]. To do so, I overwrote the OverlayView[14] class of Google Map API, so that the new custom overlay can show both the colorful pictures and numbers on it.
+
+Conclusion:
+The main idea of this server side clustering is to calculate as much as possible when storing the tickets in Solr. When doing the clustering on Solr server, it only needs to use the Solr Stats Component to group tickets by cluster id and calculate the centroid. This designing idea can apply to many GIS applications with huge point data. 
+
+References:
+
+[1] Solr 4.0 Spatial Search:
+http://wiki.apache.org/solr/SolrAdaptersForLuceneSpatial4
+
+[2] Too Many Markers!
+https://developers.google.com/maps/articles/toomanymarkers
+
+[3] Solutions to the Too Many Markers problem with the Google Maps JavaScript API V3:
+http://gmaps-samples-v3.googlecode.com/svn/trunk/toomanymarkers/toomanymarkers.html
+
+[4] Client side marker clusterer:
+https://code.google.com/p/google-maps-utility-library-v3/source/browse/trunk/markerclustererplus/src/markerclusterer.js?r=360
+
+[5] OverlappingMarkerSpiderfier:
+https://github.com/jawj/OverlappingMarkerSpiderfier
+
+
+[6] Solr Stats Component:
+http://wiki.apache.org/solr/StatsComponent
+
+[7] Base 32 Geohash:
+https://github.com/asonge/php-geohash/blob/master/geohash.php
+
+[8] Base 32 GeoHash:
+http://en.wikipedia.org/wiki/Geohash#Decode_from_base_32
+
+
+[9] Geocluster: Server-side clustering for mapping in Drupal based on Geohash:
+https://groups.drupal.org/node/296238
+
+[10] Slides to show how the geohash code work:
+http://www.slideshare.net/LucidImagination/spatial-search-with-geohashes
+
+[11] Haversine formula:
+http://en.wikipedia.org/wiki/Haversine_formula
+
+[12] Distance based marker clustering using Haversine algorithm:
+http://www.appelsiini.net/2008/11/introduction-to-marker-clustering-with-google-maps
+
+[13] clustermap -- Visualizing Clusters of Markers on Google Maps (v3):
+https://code.google.com/p/clustermap/source/browse/trunk/clustermap.js
+
+[14] Custom Overlays:
+https://developers.google.com/maps/documentation/javascript/overlays#CustomOverlays
