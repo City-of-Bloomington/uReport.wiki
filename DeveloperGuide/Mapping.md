@@ -74,14 +74,13 @@ https://code.google.com/p/google-maps-utility-library-v3/source/browse/trunk/mar
 [5] OverlappingMarkerSpiderfier:
 https://github.com/jawj/OverlappingMarkerSpiderfier
 
-
 [6] Solr Stats Component:
 http://wiki.apache.org/solr/StatsComponent
 
-[7] Base 32 Geohash:
+[7] Base 32 Geohash API:
 https://github.com/asonge/php-geohash/blob/master/geohash.php
 
-[8] Base 32 GeoHash:
+[8] Base 32 Geohash Definition:
 http://en.wikipedia.org/wiki/Geohash#Decode_from_base_32
 
 [9] Geocluster: Server-side clustering for mapping in Drupal based on Geohash:
