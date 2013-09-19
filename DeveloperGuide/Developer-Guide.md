@@ -3,7 +3,7 @@ What Git workflow are we going to adopt?
 How does all this code fit together?
 What goes where?
 
-# **Marker Clustering on Server Side.**
+# **Marker Clustering on Server Side**
 
 * Open Source Application: uReport (https://github.com/City-of-Bloomington/uReport)
 * Author: Quan Zhang (quanzhang@acm.org)
