@@ -43,7 +43,7 @@ begin
         if the centroid of the closest cluster c is within r distance to t
             assign c’s cluster id to t;
         else
-            assign a new cluster id to t.
+            assign a new cluster id to t;
         end
     end
 end
