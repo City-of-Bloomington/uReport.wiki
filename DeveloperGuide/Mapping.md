@@ -30,7 +30,7 @@ In this way, we can display the clusters with count on the centroid very fast. H
 
 [[/DeveloperGuide/images/geohash.png]]
 
--> The markers are actually clusters, I didn't use image to represent marker at that time <-
+(The markers are actually clusters, I didn't use image to represent marker at that time)
 
 ### Distance based clustering on server side:
 The distance based clustering [12] on server side can solve the problems in grid based one. The distribution of clusters will never be orderly and the distance between the clusters are guaranteed. The distance based algorithm performs in SQL. In the tickets table, we added new fields “cluster_id_lv0”, “cluster_id_lv1”, …, “cluster_id_lv6”. The clustering level is similar to that of geohash, clustering levels are corresponding to zoom level in Google Map. We only need to care the zoom level from 21 to 10, since we are only handling data in Bloomington Area. For a particular clustering level, we assign the cluster id to each ticket. When calculating distance, we used Haversine formula [11].
@@ -48,7 +48,7 @@ begin
     end
 end
 </code></pre>
--> Cluster ID assigning pseudo code <-
+(Cluster ID assigning pseudo code)
 ```mysql
 SELECT id,x(center) as longitude, y(center) as latitude,
     ( SELECT
@@ -64,7 +64,7 @@ WHERE level=?
 order by distance
 LIMIT 1
 ```
--> SQL query embedded in PHP <-
+(SQL query embedded in PHP)
 
 To cluster in this way, The displaying effect becomes much better, no matter how many tickets are there, the server can calculate the centroid of clusters and the number of tickets in the clusters instantaneously. But the time to assign cluster id for each tickets for each cluster level is very long. It takes up to 18 hours to finish assigning cluster id. However it is acceptable, because this calculation will only happen once.  Later when the user add more tickets into existed database, it just need to calculate for that one ticket, which is very fast.
 
@@ -77,9 +77,9 @@ localhost/solr/quan/select?q=*:*&fq=cluster_id_lv0(2518 OR 2618 OR 12509)&fq=coo
 Finally, I displayed the clusters in colorful pictures[13]. To do so, I overwrote the OverlayView[14] class of Google Map API, so that the new custom overlay can show both the colorful pictures and numbers on it.
 
 [[/DeveloperGuide/images/distance_large.png]]
--> Large clusters in upper zoom level <-
+(Large clusters in upper zoom level)
 [[/DeveloperGuide/images/distance_small.png]]
--> Small clusters and individual tickets in lower zoom level <-
+(Small clusters and individual tickets in lower zoom level)
 
 ## Conclusion:
 The main idea of this server side clustering is to calculate as much as possible when storing the tickets in Solr. When doing the clustering on Solr server, it only needs to use the Solr Stats Component to group tickets by cluster id and calculate the centroid. This designing idea can apply to many GIS applications with huge point data. 
