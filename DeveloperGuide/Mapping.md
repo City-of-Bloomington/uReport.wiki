@@ -2,7 +2,7 @@
 * Author: Quan Zhang (quanzhang@acm.org)
 * Mentor: Cliff Inghamn (inghamn@bloomington.in.gov)
 * Sponsor: Google Inc. (Google Summer of Code)
-* Focus Area: GIS, Clustering, large data
+* Focus Area: GIS, Clustering, Big Data
 * When: June - September, 2013
 * Where: Bloomington City Hall, IT services Dept.
 * Address: 401 N Morton St, Suite 150, Bloomington IN 47402
