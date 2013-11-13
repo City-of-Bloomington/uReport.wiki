@@ -1,5 +1,3 @@
-# Solr
-
 CRM allows for custom fields to be defined at both the Ticket level and the
 Issue level. Storing additional fields on an ad-hoc basis in a relational
 database makes searching for records based on those fields very challenging.
@@ -15,7 +13,11 @@ These instructions work for Solr 4.4+.  Previous Solr web apps have slightly mor
 These are the abridged instructions.  They only cover how to install Solr as a war file in Tomcat.  If your Java environment is different, you should refer to the full instructions on the Solr Wiki http://wiki.apache.org/solr/.  Again, all of these directories are the ones I typically use for web applications.  (Your server and directory decisions are your own.)
 
 ## Download and Extract
-Download the latest version of Solr from http://lucene.apache.org/solr
+Download the latest version of Solr from http://lucene.apache.org/solr.  I put the tarball into /usr/local/src and extract it there.
+```bash
+sudo /usr/local/src
+sudo tar xzvf solr-4.5.1.tgz
+```
 
 ## Copy war file into place
 ```bash
