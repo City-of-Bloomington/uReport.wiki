@@ -22,9 +22,8 @@ sudo tar xzvf solr-4.5.1.tgz
 ## Copy war file into place
 ```bash
 sudo cp /usr/local/src/solr-4.5.1/dist/solr-4.5.1.war /srv/webapps/solr.war
-```
-
 sudo service tomcat start
+```
 Tomcat will expand the war file and install it as a web application.  Once it's expanded, you'll need to stop Tomcat again, and finish the rest of the configuration.  We have to have the solr application expanded so we can get at the configuration files inside.
 
 ```bash
