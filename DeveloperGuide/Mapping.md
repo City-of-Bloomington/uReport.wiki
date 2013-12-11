@@ -1,6 +1,6 @@
 * Open Source Application: uReport (https://github.com/City-of-Bloomington/uReport)
 * Author: Quan Zhang (quanzhang@acm.org)
-* Mentor: Cliff Inghamn (inghamn@bloomington.in.gov)
+* Mentor: Cliff Ingham (inghamn@bloomington.in.gov)
 * Sponsor: Google Inc. (Google Summer of Code)
 * Focus Area: GIS, Clustering, Big Data
 * When: June - September, 2013
