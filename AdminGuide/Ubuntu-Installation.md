@@ -49,7 +49,8 @@ libjpeg-dev \
 libpng-dev \
 libxpm-dev \
 libfreetype6-dev \
-libpcre3-dev
+libpcre3-dev \
+libicu-dev
 ```
 
 ## Firewall
