@@ -33,13 +33,6 @@ Web service and error reporting calls are implemented using curl functions.
 We support integrating with LDAP or ADS directories for user information
 and, if desired, authentication.
 
-#### Solr
-This is a PECL extension. You'll need to install it by doing:
-```bash
-pecl install solr
-```
-Full documentation is in the [[PHP manual|http://us.php.net/manual/en/book.solr.php]].
-
 ### General Configuration Notes
 
 PHP needs the following ini settings that might differ from the default `php.ini`
