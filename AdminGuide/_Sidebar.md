@@ -5,7 +5,6 @@
     * [[Backup / Restore|Backup]]
     * [[CAS]]
     * [[LDAP]]
-    * [[Solr]]
 * [[Post-Install Setup|Post-Install]]
 
 # [[Linux-Setup]]
@@ -15,4 +14,5 @@
 * [[Tomcat]]
 * [[Apache]]
 * [[Tomcat Connectors]]
+* [[Solr]]
 * [[PHP]]

@@ -68,8 +68,7 @@ Alias /crm "/var/www/sites/crm/public"
 <Directory "/var/www/sites/crm/public">
     Options FollowSymLinks
     AllowOverride None
-    Order allow,deny
-    Allow from all
+    Require all granted
 
     RewriteEngine On
     RewriteBase /crm
