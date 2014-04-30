@@ -1,20 +1,51 @@
-uReport comes with a GUI to add all of the components to your custom install. You must be a site administrator to edit any of these features. All can be found under the "Admin" link in the header.
+# Post-Install Setup
+After you finishing running through all the installation, you should be able to load the home page in your browser.  It should look something like this:
 
-Under the Admin menu, you'll find links to add departments, categories, users, and more.
+!(https://github.com/City-of-Bloomington/uReport/wiki/AdminGuide/images/freshInstall.png)
 
-##Add Departments
-Start by adding departments. You'll need this list to add users to their appropriate dept and choose which department handles a given category. After you set up actions and categories, come back to the departments and select which actions and categories each department will need.
+You should have already [created an administrator account](https://github.com/City-of-Bloomington/uReport/wiki/Install#create-an-administrator-account) for yourself, and be able to successfully login to your new system.
 
-The default user for each department will be assigned any new case with a category associated with that department. Authenticated users can decide who to assign a case to, but any case reported by a member of the public using a proxy form or one of the mobile apps will be automatically assigned to a default user.
+Once logged in, on the Admin screen, you'll find links to User Accounts, Departments, Categories, and more.
 
-####The actions and categories associated with a department
+Users, Departments, Categories, and Actions are all inter-related, so there is a fair amount of switching back and forth.  For instance, you cannot completely set up a department until you've entered the categories that department will work with;  and you cannot provide complete information for a category until you've created the department.  So it is a little bit of chicken-and-egg problem.
 
-Giving each department its own set of actions keeps a small manageable set of options for the users. **If no action is selected for a department, when a user of that department is logged in and looking at a case, the DIV to perform an action will not be displayed.**
+## People and User Acconts
+While any person with a "Staff" user account can add and edit People.  However, only an "Administrator" user account can add and edit other user accounts.  User accounts are attached to people in the system, and creating new user accounts is creating new people in the system.  As an adminsitrator, you can also look up existing people in the system and create a user account for them.
 
-The list of categories populates the drop down menu on the new case form. This should be the list of frequently assigned categories by that department. There is also a link to see all categories on the new case form. This list of categories acts like a "quick list" for the user so that they're not searching a cumbersome list every time they need to add a new case.
+## Departments
+The system comes with an example department already started.  You can edit the name as well as add some other departments.  Right now, these departments will be empty.  Once you have some departments in place, you can start assigning user accounts to departments.
 
-##Add Groups
-We recommend you add groups before adding categories. Groups organize categories when displaying them on the mobile apps or the proxy forms. For an example, see [http://bloomington.in.gov/uReport](http://bloomington.in.gov/uReport). The first thing you see are the groups. Then selecting a group will give you access to the categories underneath.
+You'll need some departments in place before you can assign user accounts to their departments.  After we've set up some user accounts, categories, and actions, we'll come back to the departments list and update them with more information.
 
-##Add Categories
-The name and description will be displayed on the new report form. The department associated with the category will be assigned any new case of this type by default. Cases can be reassigned by authenticated users.
+### Default Person
+A department's default person is the person who is assigned new cases that are not assigned to anyone else.  These are usually the cases that arrive from the Open311 clients.  When a city staff member creates a new case, the staff member must choose who to assign the case to.
+
+uReport will always assign a case to someone.  There has to be someone accountable for each and every case in the system.
+
+## Categories
+Categories define what reports are available to be posted.  Example categories would be "Potholes", "Graffiti", or "Street Light Out".  You are defining what types of reports you want to receive.
+
+### Groups
+Categories are organized into Groups, to make it easier for citizens to browse and find the category to report.  The system starts with a few example groups already defined.  Most likely, you will want to set up your own groups, organizing whatever categories your city will have.
+
+For example, see Bloomington's groups and categories: http://bloomington.in.gov/uReport. The first thing you see are the groups. Selecting a group will show the categories in that group.
+
+### Category Department
+When adding or editing a category, you must choose the department that is primarily responsible for handling cases in that category.  You must have already created any departments you need.  The existing departments will be available in the drop down.
+
+## Department Categories
+Now that you've entered some categories, we can go back to editing the departments.
+
+City staff will be able to add new cases to the system, and must choose what category they are entering.  Once you've started adding several categories, the full list becomes cumbersome for city staff to pick from.  Staff members typically are only entering new cases for their own department.
+
+On the New Case screen for city staff, they will have a short select list of categories for their department to pick from.  Once you've added categories, you can go back and edit the departments again, this time assigning some quick pick categories to each department.
+
+## Actions
+Actions are what city staff do to cases over time.  uReport comes with a small set of system actions that are already defined and available for all cases: (Open, Close, Assign, Refer, and Update).
+
+In addition to these system actions, you can also define custom actions.  These provide a way for city staff to record any special steps they want to keep track of while resolving reported cases.  **Note:** the system **does not** enforce any particular workflow for these actions.  In other words, you cannot require that the actions on a case take place in any particular order.  Even without workflow, actions can still be useful for record-keeping.
+
+### Department Actions
+After creating some actions, you can go back and edit the departments you would like to have those actions.
+
+Giving each department its own set of actions keeps a small manageable set of options for city staff. If no actions are selected for a department, when a user of that department is logged in and looking at a case, the action form will not be displayed.
