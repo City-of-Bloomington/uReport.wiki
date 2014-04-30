@@ -1,4 +1,4 @@
-# Editing an Exisiting Case
+Watch our [youtube video](https://www.youtube.com/watch?v=pmld1AoOEEA) on editing cases.
 
 Note: A Case must have an open status in order to edit it. If the status is
 closed, you cannot edit the case. You can reopen the casse in order to make
