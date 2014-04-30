@@ -6,12 +6,12 @@ You should have already [created an administrator account](https://github.com/Ci
 
 Once logged in, on the Admin screen, you'll find links to User Accounts, Departments, Categories, and more.
 
-Users, Departments, Categories, and Actions are all inter-related, so there is a fair amount of switching back and forth.  For instance, you cannot completely set up a department until you've entered the categories that department will work with;  and you cannot provide complete information for a category until you've created the department.  So it is a little bit of chicken-and-egg problem.
+Users, Departments, Categories, and Actions are all inter-related, so there is a fair amount of switching back and forth.  For instance, you cannot completely set up a department until you've entered the categories that department will work with, and you cannot provide complete information for a category until you've created the department.
 
 [[/AdminGuide/images/adminScreen.png]]
 
 ## People and User Acconts
-While any person with a "Staff" user account can add and edit People.  However, only an "Administrator" user account can add and edit other user accounts.  User accounts are attached to people in the system, and creating new user accounts is creating new people in the system.  As an adminsitrator, you can also look up existing people in the system and create a user account for them.
+Any person with a "Staff" user account can add and edit People, however only an "Administrator" user account can add and edit other user accounts.  User accounts are attached to people in the system, and creating new user accounts is creating new people in the system.  As an administrator, you can also look up existing people in the system and create a user account for them.
 
 ## Departments
 The system comes with an example department already started.  You can edit the name as well as add some other departments.  Right now, these departments will be empty.  Once you have some departments in place, you can start assigning user accounts to departments.
@@ -37,9 +37,9 @@ When adding or editing a category, you must choose the department that is primar
 ## Department Categories
 Now that you've entered some categories, we can go back to editing the departments.
 
-City staff will be able to add new cases to the system, and must choose what category they are entering.  Once you've started adding several categories, the full list becomes cumbersome for city staff to pick from.  Staff members typically are only entering new cases for their own department.
+City staff will be able to add new cases to the system and must choose what category they are entering.  Once you've started adding several categories, the full list becomes cumbersome for city staff to pick from.
 
-On the New Case screen for city staff, they will have a short select list of categories for their department to pick from.  Once you've added categories, you can go back and edit the departments again, this time assigning some quick pick categories to each department.
+On the New Case screen for city staff, they will have a short select list of categories for their department to pick from. (The full list of categories is a link right below it). Once you've added categories, you can go back and edit the departments again, this time assigning some quick pick categories to each department. These should be the categories most frequently used by the department. Any user of that department has the ability to edit this list.
 
 ## Actions
 Actions are what city staff do to cases over time.  uReport comes with a small set of system actions that are already defined and available for all cases: (Open, Close, Assign, Refer, and Update).
