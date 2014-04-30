@@ -8,6 +8,8 @@ Once logged in, on the Admin screen, you'll find links to User Accounts, Departm
 
 Users, Departments, Categories, and Actions are all inter-related, so there is a fair amount of switching back and forth.  For instance, you cannot completely set up a department until you've entered the categories that department will work with;  and you cannot provide complete information for a category until you've created the department.  So it is a little bit of chicken-and-egg problem.
 
+[[/AdminGuide/images/adminScreen.png]]
+
 ## People and User Acconts
 While any person with a "Staff" user account can add and edit People.  However, only an "Administrator" user account can add and edit other user accounts.  User accounts are attached to people in the system, and creating new user accounts is creating new people in the system.  As an adminsitrator, you can also look up existing people in the system and create a user account for them.
 
@@ -48,3 +50,29 @@ In addition to these system actions, you can also define custom actions.  These 
 After creating some actions, you can go back and edit the departments you would like to have those actions.
 
 Giving each department its own set of actions keeps a small manageable set of options for city staff. If no actions are selected for a department, when a user of that department is logged in and looking at a case, the action form will not be displayed.
+
+
+## Additional Setup
+You might take a look at the rest of the settings available in the admin screen.  The system comes with some example settings already populated.  These should be fairly self-explanatory, you can edit values for these, as well as add your own.
+
+* Substatus
+* Contact Methods
+* Issue Types
+
+### Labels
+You can create labels to be used as a tagging system for cases.  They just provide an additional way to organize and search for the cases.
+
+### Applications
+This is where you issue api_keys for any applications you wish to allow access to post reports via Open311.    Open311 clients require an api_key to be allowed to post reports.  In order to provide access to client software, you'll need to generate an api_key here, then give that api_key to the developer of the software.
+
+The City of Bloomington has a few open source clients available that can be used to interact with uReport via the Open311 api.
+
+* https://github.com/City-of-Bloomington/open311-proxy
+* https://github.com/City-of-Bloomington/open311-mobile
+* https://github.com/City-of-Bloomington/open311-android
+
+We also publish a generic version of the open311-mobile and open311-android as GeoReporter.  The GeoReporter app is available in Apple's App Store as well as Google Play.
+
+If you would like, once you have a copy of uReport up and available to the public, we can add your city to the generic mobile apps.  Just create an api_key in for us in uReport's Applications and let us know.  We'll add the api_key to the mobile apps, and your citizens will be able to use one of those mobile apps to report to your city.
+
+Of course, you can write your own custom mobile app client, or use any other Open311 capable client for your city.
