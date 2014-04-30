@@ -127,11 +127,11 @@ Rental lookups can be disabled by leaving `RENTAL_SERVICE` undefined in
 ### [[Skidder|http://code.google.com/p/skidder]] (External Error Logging)
 
 In the City of Bloomington, we have a central web service, called Skidder, that
-all web applications report and errors to. Skidder collects the errors, reports
+all web applications report any errors to. Skidder collects the errors, reports
 them to developers, and provides for browsing, slicing, and dicing the error
 reports. Direct notification to developers when errors occur is the best way to
 make sure bugs are fixed quickly.
 
-Skidder is open source and available at [[http://code.google.com/p/skidder]]
+Skidder is open source and available at [[https://github.com/City-of-Bloomington/skidder]]
 
 Skidder reporting can be left undefined in `configuration.inc`, if not not desired.
