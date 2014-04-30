@@ -1,7 +1,6 @@
 # Post-Install Setup
 After you finishing running through all the installation, you should be able to load the home page in your browser.  It should look something like this:
-
-!(https://github.com/City-of-Bloomington/uReport/wiki/AdminGuide/images/freshInstall.png)
+[[/AdminGuide/images/freshInstall.png]]
 
 You should have already [created an administrator account](https://github.com/City-of-Bloomington/uReport/wiki/Install#create-an-administrator-account) for yourself, and be able to successfully login to your new system.
 
