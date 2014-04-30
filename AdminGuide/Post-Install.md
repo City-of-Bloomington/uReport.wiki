@@ -1,1 +1,1 @@
-# Post-Installation Setup
+uReport comes with a GUI to add all of the components to your custom install. You must be a site administrator.
