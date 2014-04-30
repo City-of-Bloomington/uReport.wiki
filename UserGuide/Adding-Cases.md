@@ -1,4 +1,4 @@
-# Adding a New Case
+`<iframe width="420" height="315" src="//www.youtube.com/embed/V7j9FZzfCtU" frameborder="0" allowfullscreen></iframe>`
 
 There are three ways to add a new case using uReport:
 
