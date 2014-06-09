@@ -32,6 +32,7 @@ sudo ./configure --prefix=/usr/local/php \
 --enable-gd-native-ttf \
 --with-jpeg-dir=/usr \
 --with-freetype-dir=/usr \
+--enable-intl \
 ```
 
 ### Ubuntu library directorys
