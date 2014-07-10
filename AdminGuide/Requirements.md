@@ -17,9 +17,9 @@ good as a user's password. Hosting over SSL minimizes this risk.
 The Open311 interface is implemented relying on Apache's mod_rewrite to
 route requests to the correct PHP script.
 
-## [[PHP|http://php.net]] >= 5.3
+## [[PHP|http://php.net]] >= 5.4
 
-This application relies on code features only found in PHP 5.3 and greater. In
+This application relies on code features only found in PHP 5.4 and greater. In
 addition there are particulay PHP libraries that we rely on. Make sure these are
 available in your PHP install.
 
@@ -38,7 +38,7 @@ and, if desired, authentication.
 PHP needs the following ini settings that might differ from the default `php.ini`
 
 * register_globals: off
-    - With PHP 5.3 this should be the default, but some hosts have it enabled.
+    - With PHP 5.4 this should be the default, but some hosts have it enabled.
 * error_reporting:
     - CRM is written to work with no errors with error_reporting set to
       `E_ALL | E_STRICT`.
@@ -61,17 +61,14 @@ PHP needs the following ini settings that might differ from the default `php.ini
 There are several drop-in replacements for MySQL.
 
 ## Third Party Libraries
+All of the required libraries now come bundled, if you download from the
+[[Releases|https://github.com/City-of-Bloomington/uReport/releases]].
+However, if you have lots of applications and want to use a central library
+repository for them, you can always edit `configuration.inc` to point to
+your own copies of these libraries.
 
-### [[Zend Framework|http://framework.zend.com]]
-CRM uses a few features from the ZendFramework. You will need to download the
-ZendFramework and put it somewhere accessible by Apache.  In `configuration.inc`,
-you'll set the path to wherever you put it.
-
-### [[YUI 3|https://yuilibrary.com]]
-The javascript for CRM relies on the YUI library. Most production installs
-depend on external hosting for YUI, either from Yahoo or Google. However, if you
-want, you can download YUI and host it yourself. In `configuration.inc`,
-point to whatever host you're using for YUI.
+* [[Zend Framework|http://framework.zend.com]]
+* [[YUI 3|https://yuilibrary.com]]
 
 ## External Web Services (required)
 ### [[Solr|http://lucene.apache.org/solr]]
