@@ -106,10 +106,18 @@ mysql -p crm < mysql.sql
 
 ## CRM configuration
 
-CRM comes with an empty configuration file called `configuration.inc.default`.
-The default file must be copied and the new file given the correct name,
-`configuration.inc`. You will need to run through the new `configuration.inc`
-and provide values for all the settings listed.
+The configuration setup has changed in version 1.10.  There is still the
+old `configuration.inc`, however all of the stuff you would normally customize
+has been moved into a seperate `site_config.inc`.
+
+This change has come because of the new multi-home installation support.  Now,
+a single uReport installation can host multiple sites, each with it's own database
+and data directory.  The data directory is now referred to as the "SITE_HOME" in
+`configuration.inc`.
+
+All of the site-specific stuff is stored in this directory.  This also includes
+any and all templating overrides.  For more information on site templating, check
+out [Theming]
 
 ## Verify installation
 

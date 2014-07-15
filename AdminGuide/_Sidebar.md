@@ -6,6 +6,7 @@
     * [[CAS]]
     * [[LDAP]]
 * [[Post-Install Setup|Post-Install]]
+	* [[Theming]]
 
 # [[Linux-Setup]]
 * [[Ubuntu Installation]]
