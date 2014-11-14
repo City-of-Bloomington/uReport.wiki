@@ -33,6 +33,7 @@ sudo ./configure --prefix=/usr/local/php \
 --with-jpeg-dir=/usr \
 --with-freetype-dir=/usr \
 --enable-intl \
+--with-gettext \
 ```
 
 ### Ubuntu library directorys
