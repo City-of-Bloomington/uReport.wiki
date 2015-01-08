@@ -109,9 +109,12 @@ date.default_latitude = 39.169927
 
 ; http://php.net/date.default-longitude
 date.default_longitude = -86.536806
+
+[intl]
+intl.default_locale = en_US
 ```
 
-Those last ones are important to uReport.  uReport uses the lat, long configured on the server as the default coordinates for the maps.
+uReport uses the lat, long configured on the server as the default coordinates for the maps.
 
 ## Restart Apache
 `sudo service apache restart`
