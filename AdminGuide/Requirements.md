@@ -1,4 +1,18 @@
 # Requirements
+We use Ubuntu for production deployments.  Here's the full list of packages for
+an Ubuntu machine.
+
+```bash
+sudo apt-get install language-pack-en gettext default-jre imagemagick xsltproc \
+apache2 libapache2-mod-php \
+mysql-client mysql-server libmysqlclient-dev \
+php-common php-cli php-mysql php-json php-readline php-mbstring php-intl php-curl php-ldap php-xsl
+```
+
+## Locale
+The i18n libraries for uReport rely on the locale being available in the
+operating system.  Make sure the language you want to use is installed in
+the OS.
 
 ## Web Server
 
@@ -17,7 +31,7 @@ good as a user's password. Hosting over SSL minimizes this risk.
 The Open311 interface is implemented relying on Apache's mod_rewrite to
 route requests to the correct PHP script.
 
-## [[PHP|http://php.net]] >= 5.4
+## [[PHP|http://php.net]] >= 7.2
 
 This application relies on code features only found in PHP 5.4 and greater. In
 addition there are particulay PHP libraries that we rely on. Make sure these are
@@ -60,22 +74,18 @@ PHP needs the following ini settings that might differ from the default `php.ini
 
 There are several drop-in replacements for MySQL.
 
+## [[Solr|http://lucene.apache.org/solr]]
+
+The search interface is written to use Solr. You will need to install a Solr
+server somewhere accessible to this web application. In `configuration.inc`,
+point to wherever you installed Solr.
+
 ## Third Party Libraries
 All of the required libraries now come bundled, if you download from the
 [[Releases|https://github.com/City-of-Bloomington/uReport/releases]].
 However, if you have lots of applications and want to use a central library
 repository for them, you can always edit `configuration.inc` to point to
 your own copies of these libraries.
-
-* [[Zend Framework|http://framework.zend.com]]
-* [[YUI 3|https://yuilibrary.com]]
-
-## External Web Services (required)
-### [[Solr|http://lucene.apache.org/solr]]
-
-The search interface is written to use Solr. You will need to install a Solr
-server somewhere accessible to this web application. In `configuration.inc`,
-point to wherever you installed Solr.
 
 ## External Web Services (optional)
 
@@ -86,7 +96,7 @@ from city to city. CRM is written to expect custom XML data from webservices of
 applications that provide this information. Setting up the webservice interfaces
 to these applications will propably require custom code.
 
-### [[CAS|http://www.jasig.org/cas]] (Single Sign on)
+### [[CAS|https://www.apereo.org/projects/cas]] (Single Sign on)
 
 For improved security, all City of Bloomington web applications are configured
 to use CAS for authentication. This way, passwords never need to be stored in
@@ -94,17 +104,15 @@ individual web applications and users only ever type their passwords into one
 website. If you have your own CAS server, you can configure CRM to do CAS
 authentication.
 
-You will need to download the phpCAS library from
-[[https://wiki.jasig.org/display/CASC/phpCAS]].
-
 CAS authentication can be disabled by leaving it undefined in `configuration.inc`
 
 ### Master Address
 
 CRM can use a Master Address system for reverse geolocation and address
 validation. Talking to a MasterAddress webservice is handled entirely in
-`classes/AddressService.php`. You will need to adapt the functions in this class
-to match your own addressing server.
+`classes/AddressService.php`. The release includes the implementation we use
+for the City of Bloomington, Indiana.  You will need to adapt the functions
+in this class to match your own addressing server.
 
 MasterAdress lookups can be disabled by leaving `ADDRESS_SERVICE` undefined in
 `configuration.inc`
@@ -121,14 +129,14 @@ your own situation.
 Rental lookups can be disabled by leaving `RENTAL_SERVICE` undefined in
 `configuration.inc`
 
-### [[Skidder|http://code.google.com/p/skidder]] (External Error Logging)
+### [[Graylog|https://www.graylog.org/]] (External Error Logging)
 
-In the City of Bloomington, we have a central web service, called Skidder, that
-all web applications report any errors to. Skidder collects the errors, reports
+In the City of Bloomington, we have a central logging service, that
+all web applications report any errors to. Graylog collects the errors, reports
 them to developers, and provides for browsing, slicing, and dicing the error
 reports. Direct notification to developers when errors occur is the best way to
 make sure bugs are fixed quickly.
 
-Skidder is open source and available at [[https://github.com/City-of-Bloomington/skidder]]
+Graylog is open source and available at [[https://www.graylog.org/releases]]
 
-Skidder reporting can be left undefined in `configuration.inc`, if not not desired.
+Graylog reporting can be left undefined in `configuration.inc`, if not not desired.

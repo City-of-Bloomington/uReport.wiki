@@ -1,12 +1,14 @@
 # Install
 ## About this guide
-These instructions focus on installing crm on a *nix machine with the Apache
-webserver. If you are installing on Windows using IIS, you will need to do the
+These instructions focus on installing crm on an Ubuntu machine with the Apache
+webserver. If you are installing on a different OS, you will need to do the
 equivalent steps for your environment.
+
+You should already have installed all the system requirements.
 
 ## Downloading
 The latest stable release is available at
-[[Github|https://github.com/City-of-Bloomington/uReport/downloads]].
+[[Github|https://github.com/City-of-Bloomington/uReport/releases]].
 
 If you want to live on the bleeding edge, new features and bug fixes take place
 in the master branch. You can checkout the latest copy of the source code with
@@ -19,12 +21,12 @@ git clone https://github.com/City-of-Bloomington/uReport.git
 You can uncompress the tarball with the command (replacing "x.x.x" with your
 downloaded version number):
 ```bash
-tar xzvf crm-x.x.x.tar.gz
+tar xzvf ureport-x.x.x.tar.gz
 ```
 
 You can then remove the tarball:
 ```bash
-rm crm-x.x.x.tar.gz
+rm ureport-x.x.x.tar.gz
 ```
 
 ## Moving into place
@@ -44,7 +46,9 @@ chown -R apache crm
 We need to tell Apache where the application is and set up the URL to host it.
 We also need to set up the mod_rewrite rules to route all traffic to index.php.
 
-### Enabling file uploads
+### PHP ini settings
+Rather than editing the php.ini file, we include the ini settings in the Apache
+configuration.
 
 PHP default values for post_max_size and upload_max_filesize are usually very
 small. Employees and members of the public can upload photos and other files to
@@ -53,32 +57,47 @@ attach to reports. You should adjust these values for your expected use case.
 ### Example configuration:
 
 ```apache
-#-------------------------------------------------------------------------
-# This Virtual Host config is intended to redirect all traffic from
-# the unencrypted versions of the application to the encrypted version
-#-------------------------------------------------------------------------
-NameVirtualHost *:80
-<VirtualHost *:80>
-	Redirect /crm https://localhost/crm
-</VirtualHost*>
-#------------------------------------------------------------------------
-# Citizen reporting and work tracking system
-#------------------------------------------------------------------------
-Alias /crm "/var/www/sites/crm/public"
-<Directory "/var/www/sites/crm/public">
+RewriteEngine On
+
+Alias /crm/COB "/srv/data/ureport/Themes/COB/public"
+<Directory "/srv/data/ureport/Themes/COB/public">
+    Options FollowSymLinks
+    AllowOverride None
+    Require all granted
+</Directory>
+
+Alias /crm/media "/srv/data/ureport/media"
+<Directory       "/srv/data/ureport/media">
     Options FollowSymLinks
     AllowOverride None
     Require all granted
 
-    RewriteEngine On
     RewriteBase /crm
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME} !-f
-	RewriteCond %{REQUEST_URI} !/media/[0-9]{4}
+    RewriteRule .? /crm/index.php [NC,L]
+</Directory>
+
+Alias /crm "/srv/sites/ureport/public"
+<Directory "/srv/sites/ureport/public">
+    Options FollowSymLinks
+    AllowOverride None
+    Require all granted
+
+    RewriteBase /crm
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule .? /crm/index.php [NC,L]
 
     php_value post_max_size 10M
     php_value upload_max_filesize 10M
+    php_value error_reporting 32767
+    php_value log_errors on
+    php_value html_errors off
+    php_value arg_separator.output ";"
+    php_value arg_separator.input  ";&"
+
+    SetEnv SITE_HOME /srv/data/ureport
 </Directory>
 ```
 

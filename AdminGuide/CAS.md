@@ -1,12 +1,10 @@
 # CAS
-[[CAS|http://www.jasig.org/cas]] (Single Sign On) is supported,
-but is commented out in the `configuration.inc` by default. If you have a CAS
+[[CAS|https://www.apereo.org/projects/cas]] (Single Sign On) is supported,
+but is commented out in the `site_config.inc` by default. If you have a CAS
 server set up, uncomment the CAS settings and fill in the values for your CAS
-server. You will need to download the [[phpCAS|https://wiki.jasig.org/display/CASC/phpCAS]]
-library and put it somewhere accessible by PHP.
+server.
 
 ```php
-define('CAS','/var/www/libraries/phpCAS');
 define('CAS_SERVER','cas.somewhere.org');
 define('CAS_URI','cas');
 ```

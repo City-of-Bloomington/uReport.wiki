@@ -65,13 +65,9 @@ You can create labels to be used as a tagging system for cases.  They just provi
 ### Applications
 This is where you issue api_keys for any applications you wish to allow access to post reports via Open311.    Open311 clients require an api_key to be allowed to post reports.  In order to provide access to client software, you'll need to generate an api_key here, then give that api_key to the developer of the software.
 
-The City of Bloomington has a few open source clients available that can be used to interact with uReport via the Open311 api.
+The City of Bloomington has an open source client available that can be used to interact with uReport via the Open311 api.
 
-* https://github.com/City-of-Bloomington/open311-proxy
-* https://github.com/City-of-Bloomington/open311-mobile
-* https://github.com/City-of-Bloomington/open311-android
-
-We also publish a generic version of the open311-mobile and open311-android as GeoReporter.  The GeoReporter app is available in Apple's App Store as well as Google Play.
+* https://github.com/City-of-Bloomington/open311-nodejs
 
 If you would like, once you have a copy of uReport up and available to the public, we can add your city to the generic mobile apps.  Just create an api_key in for us in uReport's Applications and let us know.  We'll add the api_key to the mobile apps, and your citizens will be able to use one of those mobile apps to report to your city.
 
