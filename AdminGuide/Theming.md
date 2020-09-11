@@ -16,8 +16,19 @@ Some popular files to customize are:
 But really, you can override any blocks and/or templates this way.
 
 ## CSS
-I still don't have a good way of providing your own custom CSS in the SITE_HOME.
-The problem is SITE_HOME is not web accessible.  However, since you can provide your
-own custom header template, you can certainly just put custom styles into the
-header HTML itself, without using a seperate file.  That's just a workaround idea,
-for now.
+Your theme can provide a `templates/html/partials/stylesheets.inc` to point
+to whatever custom CSS you like.  The default `stylesheets.inc` assumes the
+theme css is `BASE_URI/THEME/css/screen.css`.
+
+Because the theme is in the data directory, it is not immediately web accessible.
+These days, I add an alias to the Apache config to point to the theme I want to
+use.  This way, the theme customizations survive when replacing the application
+with a new version.
+```apache
+Alias /crm/COB "/srv/data/ureport/Themes/COB/public"
+<Directory     "/srv/data/ureport/Themes/COB/public">
+    Options FollowSymLinks
+    AllowOverride None
+    Require all granted
+</Directory>
+```
