@@ -60,7 +60,7 @@ attach to reports. You should adjust these values for your expected use case.
 RewriteEngine On
 
 Alias /crm/COB "/srv/data/ureport/Themes/COB/public"
-<Directory "/srv/data/ureport/Themes/COB/public">
+<Directory     "/srv/data/ureport/Themes/COB/public">
     Options FollowSymLinks
     AllowOverride None
     Require all granted
@@ -125,14 +125,15 @@ mysql -p crm < mysql.sql
 
 ## CRM configuration
 
-The configuration setup has changed in version 1.10.  There is still the
-old `configuration.inc`, however all of the stuff you would normally customize
-has been moved into a seperate `site_config.inc`.
+The configuration setup has changed over time.  There is still the
+`bootstrap.inc`, however all of the stuff you would normally customize
+has been moved into a seperate `site_config.inc`.  The `bootstrap.inc` does
+not need to be edited at all.
 
 This change has come because of the new multi-home installation support.  Now,
 a single uReport installation can host multiple sites, each with it's own database
 and data directory.  The data directory is now referred to as the "SITE_HOME" in
-`configuration.inc`.
+`bootstrap.inc`.
 
 All of the site-specific stuff is stored in this directory.  This also includes
 any and all templating overrides.  For more information on site templating, check
@@ -156,10 +157,13 @@ need to create the initial user account for you to log in with. This will need
 to be an Administrator account so it has permission to do all the rest of the
 setup. More administrators can be created as needed using the web interface.
 
+If you prefer, you can just add a row to the `people` table in MySQL.  Or, you
+can use a PHP script for this.
+
 In your application install directory is a PHP script that can create user
 accounts.
 ```php
-include '../configuration.inc';
+include '../bootstrap.inc';
 
 $person = new Person();
 
@@ -178,7 +182,8 @@ $person->save();
 
 Once it's been modified, you'll need to run it from the command line.
 ```bash
-php scripts/createAdminUser.php
+cd scripts
+SITE_HOME=/path/to/data/dir php createAdminUser.php
 ```
 
 Once the `createAdminUser.php` script has been run, you should be able to log
