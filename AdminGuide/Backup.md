@@ -17,7 +17,7 @@ mysqldump -p --opt crm > crm.sql
 ## Backing up SITE_HOME
 All the site-specific configuration, customization, and data files are now
 store in the SITE_HOME directory.  By default, this is set to `/crm/data`,
-but you can set this wherever you like in `configuration.inc`.
+but you can set this wherever you like.
 
 Any backup just needs to preserve the contents of that directory.
 You can create a tarball of the directory with
